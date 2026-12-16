@@ -16,9 +16,9 @@ Use it for startup discovery, competitor watch, lead generation, investment sour
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [SaaSHub Alternatives API](#saashub-alternatives-api) | `/v2/saashub/alternatives` | 1 | List the alternatives SaaSHub shows for a product. |
-| [SaaSHub Product API](#saashub-product-api) | `/v2/saashub/product` | 1 | Read one SaaSHub product, including its tagline, categories, features, and screenshots. |
-| [SaaSHub Search API](#saashub-search-api) | `/v2/saashub/search` | 1 | Search SaaSHub software by keyword, slug, or product URL. |
+| [SaaSHub Alternatives API](#saashub-alternatives-api) | `/v2/saashub/alternatives` | 100 | List the alternatives SaaSHub shows for a product. |
+| [SaaSHub Product API](#saashub-product-api) | `/v2/saashub/product` | 100 | Read one SaaSHub product, including its tagline, categories, features, and screenshots. |
+| [SaaSHub Search API](#saashub-search-api) | `/v2/saashub/search` | 100 | Search SaaSHub software by keyword, slug, or product URL. |
 
 ## Table of contents
 
@@ -52,7 +52,7 @@ pip install requests        # Python
 
 List the alternatives SaaSHub shows for a product.
 
-`GET | POST https://api.piloterr.com/v2/saashub/alternatives` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/saashub/alternatives` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -206,7 +206,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Read one SaaSHub product, including its tagline, categories, features, and screenshots.
 
-`GET | POST https://api.piloterr.com/v2/saashub/product` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/saashub/product` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -388,7 +388,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search SaaSHub software by keyword, slug, or product URL.
 
-`GET | POST https://api.piloterr.com/v2/saashub/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/saashub/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -562,7 +562,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/saashub/alternatives` **1**, `/v2/saashub/product` **1**, `/v2/saashub/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/saashub/alternatives` **100**, `/v2/saashub/product` **100**, `/v2/saashub/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the SaaSHub API return?
 
